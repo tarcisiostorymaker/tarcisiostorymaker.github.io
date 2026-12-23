@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StoryMaker em Araxá-MG para Casamentos e Aniversários | Tarcisio Antunes</title>
+<meta name="description" content="StoryMaker em Araxá-MG: cobertura de stories ao vivo e captação + vídeo final para casamentos, aniversários e eventos corporativos em Araxá e região. Peça seu orçamento.">
+<meta property="og:title" content="StoryMaker em Araxá-MG para Casamentos e Aniversários | Tarcisio Antunes">
+<meta property="og:description" content="Stories ao vivo e captação + vídeo final para casamentos, aniversários e eventos corporativos em Araxá-MG e região.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --marrom:#1d120b;
+    --marrom-2:#2a1a10;
+    --dourado:#c9a24b;
+    --dourado-claro:#e6c87a;
+    --creme:#f5ead9;
+    --creme-suave:#d8c7ab;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    background:radial-gradient(120% 90% at 50% 0%,var(--marrom-2) 0%,var(--marrom) 60%);
+    color:var(--creme);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  .wrap{width:100%;max-width:720px;margin:0 auto;padding:0 24px}
+  header{text-align:center;padding:72px 0 40px}
+  .monograma{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:76px;height:76px;border:1px solid var(--dourado);border-radius:50%;
+    color:var(--dourado-claro);font-size:28px;letter-spacing:2px;margin-bottom:28px;
+  }
+  h1{font-size:clamp(32px,7vw,48px);font-weight:normal;letter-spacing:1px;line-height:1.15}
+  .cargo{
+    margin-top:14px;color:var(--dourado-claro);
+    font-family:Helvetica,Arial,sans-serif;font-size:14px;
+    letter-spacing:3px;text-transform:uppercase;
+  }
+  .linha{width:64px;height:1px;background:var(--dourado);margin:32px auto}
+  .chamada{font-size:clamp(17px,4.4vw,20px);line-height:1.65;color:var(--creme-suave);max-width:560px;margin:0 auto}
+  .chamada strong{color:var(--creme);font-weight:normal}
+  section{padding:24px 0}
+  h2{
+    text-align:center;font-weight:normal;font-size:24px;letter-spacing:1px;margin-bottom:28px;
+  }
+  .servicos{display:grid;gap:16px}
+  @media(min-width:600px){.servicos{grid-template-columns:1fr 1fr}}
+  .card{
+    border:1px solid rgba(201,162,75,.4);border-radius:14px;
+    padding:28px 24px;background:rgba(255,255,255,.02);
+  }
+  .card h3{font-weight:normal;font-size:20px;color:var(--dourado-claro);margin-bottom:12px}
+  .card p{font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.65;color:var(--creme-suave)}
+
+  .trabalhos{display:grid;gap:16px}
+  @media(min-width:600px){.trabalhos{grid-template-columns:1fr 1fr}}
+  .trabalho{
+    display:block;text-decoration:none;border:1px solid rgba(201,162,75,.4);
+    border-radius:14px;padding:24px;background:rgba(255,255,255,.02);
+    transition:background .15s ease,transform .15s ease;
+  }
+  .trabalho:hover{background:rgba(201,162,75,.08)}
+  .trabalho:active{transform:scale(.99)}
+  .trabalho .tipo{
+    font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;
+    text-transform:uppercase;color:var(--dourado);margin-bottom:10px;
+  }
+  .trabalho h3{font-weight:normal;font-size:20px;color:var(--creme);margin-bottom:14px}
+  .trabalho .ver{font-family:Helvetica,Arial,sans-serif;font-size:14px;color:var(--dourado-claro)}
+  .eventos{
+    text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:14px;
+    letter-spacing:2px;text-transform:uppercase;color:var(--creme-suave);padding:8px 0 4px;
+  }
+  .eventos span{color:var(--dourado);padding:0 6px}
+  .botoes{display:flex;flex-direction:column;gap:14px;padding:36px 0 16px;max-width:420px;margin:0 auto;width:100%}
+  .botao{
+    display:block;text-align:center;text-decoration:none;
+    font-family:Helvetica,Arial,sans-serif;font-size:16px;letter-spacing:.5px;
+    padding:16px 24px;border-radius:999px;transition:transform .15s ease,background .15s ease;
+  }
+  .botao:active{transform:scale(.98)}
+  .botao-principal{background:linear-gradient(180deg,var(--dourado-claro),var(--dourado));color:#241505;font-weight:bold}
+  .botao-secundario{border:1px solid var(--dourado);color:var(--dourado-claro)}
+  .botao-secundario:hover{background:rgba(201,162,75,.12)}
+  footer{
+    margin-top:auto;text-align:center;padding:48px 24px 36px;
+    font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--creme-suave);line-height:1.8;
+  }
+  footer .nome{color:var(--creme);letter-spacing:1px}
+</style>
+<style>
+  .texto{font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.7;color:var(--creme-suave);max-width:600px;margin:0 auto 16px;text-align:center}
+  .texto strong{color:var(--creme);font-weight:bold}
+  .passos{display:grid;gap:16px}
+  @media(min-width:600px){.passos{grid-template-columns:1fr 1fr 1fr}}
+  .links{text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:15px;padding:8px 0 24px}
+  .links a{color:var(--dourado-claro)}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="monograma">TA</div>
+      <h1>StoryMaker em Araxá-MG</h1>
+      <p class="cargo">Casamentos · Aniversários · Corporativo</p>
+      <div class="linha"></div>
+      <p class="chamada">Sou <strong>Tarcisio Antunes</strong>, StoryMaker &amp; VideoMaker Mobile. Faço a cobertura do seu evento em <strong>Araxá-MG e região</strong>, para você viver o momento enquanto eu registro cada detalhe.</p>
+    </header>
+
+    <section aria-labelledby="servicos">
+      <h2 id="servicos">Como posso cobrir seu evento</h2>
+      <div class="servicos">
+        <article class="card">
+          <h3>Stories ao vivo</h3>
+          <p>Os melhores momentos aparecendo nos stories enquanto a festa acontece, para todo mundo acompanhar de onde estiver — em tempo real, direto do seu evento em Araxá ou na região.</p>
+        </article>
+        <article class="card">
+          <h3>Captação + vídeo final</h3>
+          <p>Captação completa do evento sem stories ao vivo, com um vídeo final editado depois — para guardar, rever e compartilhar quando quiser.</p>
+        </article>
+      </div>
+      <p class="eventos">Casamentos <span>·</span> Aniversários <span>·</span> Corporativo</p>
+    </section>
+
+    <section aria-labelledby="atendimento">
+      <h2 id="atendimento">Atendimento em Araxá e região</h2>
+      <p class="texto">Atendo em <strong>Araxá-MG e região</strong>. Para eventos fora da cidade, o deslocamento é combinado no orçamento, de forma transparente, antes de fechar.</p>
+    </section>
+
+    <section aria-labelledby="como-funciona">
+      <h2 id="como-funciona">Como funciona</h2>
+      <div class="passos">
+        <article class="card">
+          <h3>1. Pedido de orçamento</h3>
+          <p>Você conta o tipo de evento, a data e a cidade pelo formulário ou pelo WhatsApp.</p>
+        </article>
+        <article class="card">
+          <h3>2. Proposta</h3>
+          <p>Você recebe a proposta com o serviço e as condições, sem compromisso.</p>
+        </article>
+        <article class="card">
+          <h3>3. Data reservada</h3>
+          <p>Com o sinal de 50%, a sua data fica reservada na minha agenda.</p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="botoes" aria-label="Contato">
+      <a class="botao botao-principal" href="https://tarcisio-storymaker-orcamento.vercel.app">Pedir orçamento</a>
+      <a class="botao botao-secundario" href="https://wa.me/5534988467768">Chamar no WhatsApp</a>
+    </nav>
+
+    <p class="links">Veja a <a href="proposta.html">proposta completa</a> ou volte para a <a href="index.html">página principal</a>.</p>
+  </div>
+
+  <footer>
+    <p class="nome">Tarcisio Antunes — StoryMaker &amp; VideoMaker Mobile</p>
+    <p>Araxá-MG</p>
+  </footer>
+<script data-goatcounter="https://tarcisio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
