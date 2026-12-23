@@ -1,0 +1,31 @@
+name: Vigia do site e do formulário
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    name: Conferir site e formulário no ar
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir o site
+        run: |
+          if curl -fsS --retry 3 --retry-delay 10 --max-time 30 -o /dev/null https://tarcisiostorymaker.github.io/; then
+            echo "✅ Site no ar"
+          else
+            echo "❌ O SITE NÃO RESPONDEU"
+            exit 1
+          fi
+      - name: Conferir o formulário de orçamento
+        run: |
+          if curl -fsS --retry 3 --retry-delay 10 --max-time 30 -o /dev/null https://tarcisio-storymaker-orcamento.vercel.app/; then
+            echo "✅ Formulário no ar"
+          else
+            echo "❌ O FORMULÁRIO NÃO RESPONDEU"
+            exit 1
+          fi
