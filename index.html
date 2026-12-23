@@ -55,6 +55,22 @@
   }
   .card h3{font-weight:normal;font-size:20px;color:var(--dourado-claro);margin-bottom:12px}
   .card p{font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.65;color:var(--creme-suave)}
+
+  .trabalhos{display:grid;gap:16px}
+  @media(min-width:600px){.trabalhos{grid-template-columns:1fr 1fr}}
+  .trabalho{
+    display:block;text-decoration:none;border:1px solid rgba(201,162,75,.4);
+    border-radius:14px;padding:24px;background:rgba(255,255,255,.02);
+    transition:background .15s ease,transform .15s ease;
+  }
+  .trabalho:hover{background:rgba(201,162,75,.08)}
+  .trabalho:active{transform:scale(.99)}
+  .trabalho .tipo{
+    font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;
+    text-transform:uppercase;color:var(--dourado);margin-bottom:10px;
+  }
+  .trabalho h3{font-weight:normal;font-size:20px;color:var(--creme);margin-bottom:14px}
+  .trabalho .ver{font-family:Helvetica,Arial,sans-serif;font-size:14px;color:var(--dourado-claro)}
   .eventos{
     text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:14px;
     letter-spacing:2px;text-transform:uppercase;color:var(--creme-suave);padding:8px 0 4px;
@@ -101,6 +117,33 @@
       </div>
       <p class="eventos">Casamentos <span>·</span> Aniversários <span>·</span> Corporativo</p>
       <p class="eventos" style="text-transform:none;letter-spacing:.5px;font-size:15px">Atendimento em Araxá-MG e região</p>
+    </section>
+
+
+    <section aria-labelledby="trabalhos">
+      <h2 id="trabalhos">Trabalhos recentes</h2>
+      <div class="trabalhos">
+        <a class="trabalho" href="https://www.instagram.com/reel/DdeuQEUp3b3/" target="_blank" rel="noopener noreferrer">
+          <p class="tipo">Casamento</p>
+          <h3>Noiva Kelyne</h3>
+          <span class="ver">Ver no Instagram →</span>
+        </a>
+        <a class="trabalho" href="https://www.instagram.com/reel/DT3r8ovCSuM/" target="_blank" rel="noopener noreferrer">
+          <p class="tipo">Aniversário</p>
+          <h3>Murilo, 2 aninhos</h3>
+          <span class="ver">Ver no Instagram →</span>
+        </a>
+        <a class="trabalho" href="https://www.instagram.com/reel/DaFdAe1NWto/" target="_blank" rel="noopener noreferrer">
+          <p class="tipo">Cobertura de evento</p>
+          <h3>F ❤️ V</h3>
+          <span class="ver">Ver no Instagram →</span>
+        </a>
+        <a class="trabalho" href="https://www.instagram.com/reel/DaITsxLB2tV/" target="_blank" rel="noopener noreferrer">
+          <p class="tipo">Cobertura de evento</p>
+          <h3>Encontrinho das Pretas</h3>
+          <span class="ver">Ver no Instagram →</span>
+        </a>
+      </div>
     </section>
 
     <nav class="botoes" aria-label="Contato">
